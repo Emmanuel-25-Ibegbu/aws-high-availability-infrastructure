@@ -1,0 +1,13 @@
+# Keys and secrets
+*.pem
+*.key
+*.pub
+*.env
+
+# Zipped uploads
+*.zip
+
+# System files
+.DS_Store
+Thumbs.db
+desktop.ini
